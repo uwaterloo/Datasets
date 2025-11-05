@@ -1308,10 +1308,10 @@
   },
   {
     "buildingId": "67",
-    "buildingCode": "E7",
+    "buildingCode": "PSE",
     "parentBuildingCode": null,
-    "buildingName": "Engineering 7",
-    "alternateBuildingNames": null,
+    "buildingName": "Pearl Sullivan Engineering",
+    "alternateBuildingNames": "Engineering 7 (E7)",
     "latitude": 43.47293,
     "longitude": -80.53958
   },
